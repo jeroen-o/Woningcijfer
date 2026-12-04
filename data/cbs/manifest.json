@@ -1,0 +1,13 @@
+{
+  "gegenereerd": "2026-12-04T05:05:09Z",
+  "bron": "CBS StatLine open data (opendata.cbs.nl)",
+  "onderwerpen": {},
+  "mislukt": [
+    "nabijheid",
+    "energie",
+    "verkoop",
+    "bodem",
+    "zon",
+    "inkomen"
+  ]
+}
